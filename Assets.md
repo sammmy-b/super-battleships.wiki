@@ -9,3 +9,4 @@ Each player has the following:
   * 1 Cruiser
   * 1 Battleship
   * 1 Carrier
+* White and red pegs used for the hits and misses
