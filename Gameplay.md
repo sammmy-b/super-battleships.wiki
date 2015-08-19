@@ -1,0 +1,3 @@
+# Gameplay and rules
+The game is traditionally played on four grids, two for each player, one grid to place the ships on and one that is used to note the previous guesses. Each player places their fleet of 5 ships onto the grid, not overlapping each other or leaving the grid. The 5 ships are the Destroyer, Submarine, Cruiser, Battleship and Carrier. They all have different sizes, which also count as the ships health, the size is in grid spaces. The Destroyer is size 2, Cruiser and Submarine are both size 3, the Battleship is size 4 and the Carrier is size 5.
+A player who will go first is chosen at random (flip a coin or roll a die are common). The first player will guess 
