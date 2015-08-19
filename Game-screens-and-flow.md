@@ -1,2 +1,2 @@
 # Flow Diagram
-[[images/Flowchart.jpg]]
+[[images/Flowcart.jpg]]
